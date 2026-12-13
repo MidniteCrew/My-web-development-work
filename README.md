@@ -14,7 +14,9 @@ Links:
 
 [CONFIDENTIAL] Internal client management portal (i.e., centralized client data, email, and messaging)
 
-https://valoritech.com/    &     https://app.valoritech.com/ (company SaaS product)
+UNGUR CONSULTING: https://valoritech.com/    &     https://app.valoritech.com/ (company SaaS product)
+
+UNGUR CONSULTING: https://vitania.onrender.com/ (For a condo)
 
 SITEFLY: https://chirolecarrefour.com/ (For chiropractic clinic)
 
@@ -23,8 +25,6 @@ SITEFLY: https://santco.onrender.com/ (in progress)
 SITEFLY: https://www.beau-soleil.ca/ (For a chalet rental business)
 
 SITEFLY: https://alexia-william.onrender.com/ (For a wedding. This website is password-protected and encrypted to ensure the clients privacy.)
-
-UNGUR CONSULTING: https://vitania.onrender.com/ (For a condo)
 
 
 
